@@ -65,6 +65,10 @@
       doi: 10.1038/s41592-026-03194-8
       biotools: saccelerator
       license: MIT-0
+    - name: Sonar (unpublished)
+      summary: Framework to identify celltype collocalisation analysis.
+      repo: https://github.com/HiDiHlabs/sonar
+      license: MIT-0
 
 - group: Tools we contribute to
   tools:
