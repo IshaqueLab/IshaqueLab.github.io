@@ -12,6 +12,8 @@ Email <a href="mailto:{{ site.email }}">Naveed Ishaque</a> with a short descript
 
 ## Doctoral and postdoctoral positions
 
-Open positions are posted here and on the <a href="https://www.bihealth.org">BIH careers pages</a>. Speculative enquiries from strong candidates with a background in computational biology, machine learning or statistics are welcome at any time.
+Open positions are posted here and on the <a href="https://www.bihealth.org">BIH careers pages</a>. 
+
+While we cannot currently accept general speculative enquiries due to funding constraints, we welcome contact from self-funded PhD candidates or prospective researchers interested in applying for competitive external fellowships. If you have a strong background in computational biology, machine learning, or statistics and a project idea that aligns closely with our group's research directions, please email <a href="mailto:{{ site.email }}">Naveed Ishaque</a> to discuss potential proposal support.
 
 <!-- Add current openings below -->
