@@ -61,12 +61,13 @@
     - name: Timon Last
       title: M.D. doctoral student, Charité, Germany
       photo: /assets/img/people/timon.jpg
+    - name: Oleg Berns
+      title: M.D. doctoral student, Charité, Germany
+      photo: /assets/img/people/oleg.jpg
     - name: Eirini Agnanti
       title: MSc Applied Bioinformatics, Aristotle University of Thessaloniki, Greece
-    - name: Hosna Nikoobayan Haydari
-      title: BSc Bioinformatik, Freie Universität Berlin, Germany
-    - name: Ammara Akhtar
-      title: MSc Bioinformatics, Freie Universität Berlin, Germany
+    - name: Vasilis Papageorgiou
+      title: MSc Bioinformatics & Biocomplexity, University of Utrecht, Netherlands
 
 - group: Clinician Scientists
   members:
